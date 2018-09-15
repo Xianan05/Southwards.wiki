@@ -5,6 +5,6 @@
 * [毕业前][4]
 
 [1]: https://github.com/Xianan05/Southwards/wiki/2018_06_05
-[2]: https://github.com/Xianan05/Southwards.wiki.git
+[2]: https://github.com/Xianan05/Southwards/wiki/2018-3-27
 [3]: https://github.com/Xianan05/Southwards/wiki/2017-7-14-宗哥赠
-[4]: https://github.com/Xianan05/Southwards.wiki.git
+[4]: https://github.com/Xianan05/Southwards/wiki/2016-7-03
