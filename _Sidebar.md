@@ -6,5 +6,5 @@
 
 [1]: https://github.com/Xianan05/Southwards.wiki/2018_06_05
 [2]: https://github.com/Xianan05/Southwards.wiki.git
-[3]: https://github.com/Xianan05/Southwards.wiki.git
+[3]: https://github.com/Xianan05/Southwards/wiki/2017-7-14-宗哥赠
 [4]: https://github.com/Xianan05/Southwards.wiki.git
